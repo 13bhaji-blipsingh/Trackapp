@@ -1,0 +1,8 @@
+{
+  "name": "Remix PlateTrack",
+  "description": "Consent-based GPS vehicle tracking and live location lookup for your registered fleet by license plate.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
